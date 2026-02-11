@@ -17,8 +17,6 @@ This project implements an automated data pipeline for identifying, enriching, a
 ---
 
 ## 3. System Architecture
-![System Architecture Diagram](assets/architecture.png)
-
 ### 3.1. Data Ingestion Layer
 Target selection prioritized high-signal sources to guarantee "newly registered" status, filtering out late-stage or unicorn entities.
 *   **Sources:** Antler India 2024 Portfolio, Y Combinator W24 (India Batch), Surge 10 Cohort.
