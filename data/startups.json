@@ -1,0 +1,252 @@
+[
+    {
+        "name": "Bizup",
+        "description": "Wholesale marketplace for fashion retail",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Cautio",
+        "description": "AI-powered dashcam solutions for safer driving",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Freshcon",
+        "description": "Simplifies home cooking with ready-to-cook staples",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "HireBound",
+        "description": "Recruitment and hiring platform using AI",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Infer.so",
+        "description": "Voice bots tailored for insurance and lending industries",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Meine Electric",
+        "description": "Aluminium-air fuel cell technology",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Sustvest",
+        "description": "Fintech-led solar energy investment platform",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Keeper",
+        "description": "Personal loan facilitator using paid leaves as digital assets",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Maximize Money",
+        "description": "Financial innovation and wealth management",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Milo Drive",
+        "description": "DeepTech-powered EV fleet service",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Wonder",
+        "description": "Interactive audio learning solutions for children",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Namma Yatri",
+        "description": "Driver-centric open mobility auto-rickshaw platform",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "TradeFace",
+        "description": "Hyperlocal marketplaces for localized commerce",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Proof of Skill",
+        "description": "Decentralized job credentialing protocol",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Storefox.ai",
+        "description": "Offline retail intelligence and analytics",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Kubo Care",
+        "description": "Advanced health monitoring solutions",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Interface Labs",
+        "description": "Workplace automation studio for e-commerce",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Inamo",
+        "description": "Quick commerce dark store management",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Insurance Padosi",
+        "description": "Insurance education and personalized recommendations",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Trade Credit",
+        "description": "Supply chain finance for fresh produce retailers",
+        "source": "Antler 2024"
+    },
+    {
+        "name": "Yenmo",
+        "description": "Loan against mutual funds and investments",
+        "source": "YC W24"
+    },
+    {
+        "name": "Infinity",
+        "description": "Cross-border banking and payments for businesses",
+        "source": "YC W24"
+    },
+    {
+        "name": "Ambak",
+        "description": "Home loan comparison and transparency platform",
+        "source": "Surge 10"
+    },
+    {
+        "name": "Dezy",
+        "description": "Dental care technology and clinics",
+        "source": "Surge 10"
+    },
+    {
+        "name": "The Health Factory",
+        "description": "High-protein, zero-maida packaged bread brand",
+        "source": "Surge 10"
+    },
+    {
+        "name": "SalarySe",
+        "description": "Credit-on-UPI and financial management for employees",
+        "source": "Surge 10"
+    },
+    {
+        "name": "Fluid Analytics",
+        "description": "Cleantech for urban water pollution monitoring",
+        "source": "Pravega 2024"
+    },
+    {
+        "name": "Superplum",
+        "description": "Agritech supply chain for fresh fruits",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "UnifyApps",
+        "description": "Enterprise application integration platform",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "Soleos Solar Energy",
+        "description": "Solar EPC solutions provider",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "Vegapay",
+        "description": "B2B card management and issuance platform",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "Turno",
+        "description": "Commercial EV marketplace and financing",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "DiFacto",
+        "description": "Industrial robotics and automation solutions",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "Celcius Logistics",
+        "description": "Cold chain logistics aggregator",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "Flam",
+        "description": "AR/VR mixed reality social networking",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "CoverSure",
+        "description": "Insurtech platform for personalized insurance",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "Fyllo",
+        "description": "Precision farming and agritech IoT",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "Krutrim",
+        "description": "AI computing and large language models",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "Indkal",
+        "description": "Consumer electronics manufacturing",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "IBC",
+        "description": "Lithium-ion battery manufacturing",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "Lyskraft",
+        "description": "Omnichannel fashion platform",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "Ema",
+        "description": "Generative AI enterprise solutions",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "StockGro",
+        "description": "Social investment and trading platform",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "Hunch",
+        "description": "Social discovery and polling app",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "Rozana",
+        "description": "Rural commerce and logistics platform",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "Scrut Automation",
+        "description": "Risk and compliance automation platform",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "Accio Robotics",
+        "description": "Mobile robotics for warehouse automation",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "Newtrace",
+        "description": "Green hydrogen electrolyzer technology",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "Bambrew",
+        "description": "Sustainable packaging solutions",
+        "source": "Seed 2024"
+    },
+    {
+        "name": "Jodaro",
+        "description": "Global commerce enabler for manufacturers",
+        "source": "Seed 2024"
+    }
+]
